@@ -13,6 +13,52 @@
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 
+4.5.1. Arme el circuito que se muestra en la figura 4.1.
+
+![image](https://user-images.githubusercontent.com/105671364/176827477-c48c717a-03e7-437d-af88-abb57e30c41a.png)
+
+4.5.2. Con las dos fuentes conectadas, mida el voltaje VA y la corriente IX, respetando
+tanto la polaridad del voltaje como el sentido de la corriente que se proporcionan. Anote
+el valor de las mediciones en la tabla 4.1 y 4.2 respectivamente.
+
+![image](https://user-images.githubusercontent.com/105671364/176827538-24572c6d-4468-4fbf-a672-69a0b4ecb112.png)
+
+VOLTAJE TOTAL 
+ 
+![image](https://user-images.githubusercontent.com/105671364/176827595-0601d393-249f-40a1-8fbf-61c6872f982c.png)
+
+Corriente total respetando el sentido dado
+ 
+![image](https://user-images.githubusercontent.com/105671364/176827616-baa692a9-a984-443b-a332-d35a3fa18686.png)
+
+4.5.3. Haga “cero” la fuente de voltaje de 12 V (V2) y mida el voltaje VA y la corriente
+IX, respetando tanto la polaridad del voltaje como el sentido de la corriente que se
+proporcionan. Anote el valor de las mediciones en la tabla 4.1 y 4.2 respectivamente.
+
+![image](https://user-images.githubusercontent.com/105671364/176827645-72afe446-d3d8-447b-895b-a211b80ab151.png)
+
+VOLTAJE Va
+ 
+![image](https://user-images.githubusercontent.com/105671364/176827677-62b90845-028a-4c5d-8df2-8ed3581ae05f.png)
+
+Corriente Ix
+
+![image](https://user-images.githubusercontent.com/105671364/176827697-a049a14a-9c95-4222-a2d0-0829b0360ebe.png)
+
+4.5.4. Haga “cero” la fuente de voltaje de 20 V (V1) y mida el voltaje VA y la corriente
+IX, respetando tanto la polaridad del voltaje como el sentido de la corriente que se
+proporcionan. Anote el valor de las mediciones en la tabla 4.1 y 4.2 respectivamente.
+
+![image](https://user-images.githubusercontent.com/105671364/176827762-f4bfc4a8-46bd-4a97-9a27-78c2164b44ad.png)
+
+Voltaje en Va
+
+![image](https://user-images.githubusercontent.com/105671364/176827790-cbe86ba0-c92d-4a71-bc06-1990e8b1b2ea.png)
+
+Corriente IX
+
+![image](https://user-images.githubusercontent.com/105671364/176827815-48b6f2fe-8cba-403b-8340-f2760f5ccca8.png)
+
 
 
 
