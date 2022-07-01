@@ -9,6 +9,7 @@
 
 ## 2. MARCO TEÓRICO 
 
+![image](https://user-images.githubusercontent.com/105681693/176837876-77e97558-501a-483b-bd72-a3548bef97cf.png)
 
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
