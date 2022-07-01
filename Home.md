@@ -77,7 +77,7 @@ Medición de corriente aplicando superposición.
 
 
 ## 5. VIDEO 
-https://youtu.be/y3jknwY2MJ8
+https://youtu.be/rm1fhGu8PFw
 
 ## 6. CONCLUSIONES 
 * El propósito de realizar la superposición es hallar el valor de la corriente con una sola fuente, es decir por separado y realizar la suma algebraica de aquellas para obtener la corriente del circuito con las dos fuentes.
