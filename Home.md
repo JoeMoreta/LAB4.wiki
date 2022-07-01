@@ -77,3 +77,4 @@ https://youtu.be/y3jknwY2MJ8
 
 ## 7. BIBLIOGRAFÍA:
 * Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
+* https://www.canva.com/design/DAFFJAnPyOY/xrHZMkvOdqORIEHXcvciMQ/edit?layoutQuery=mapa+mental
