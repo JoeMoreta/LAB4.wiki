@@ -29,5 +29,4 @@ https://youtu.be/y3jknwY2MJ8
 * Los resultados obtenidos de manera analítica utilizando la superposición son iguales a los valores obtenidos en el simulador Thinkercard, es decir el teorema de superposición es un método factible para encontrar la corriente, Además se demostró que al calcular el voltaje en A con la corriente de una sola fuente y sumarla con el resultado que se realizó con la corriente de la otra fuente daba el valor del voltaje en A obtenido en Thinkercard.
 
 ## 7. BIBLIOGRAFÍA:
--
-- 
+* Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
