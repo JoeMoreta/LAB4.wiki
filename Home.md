@@ -30,7 +30,7 @@ VOLTAJE TOTAL
 
 Corriente total respetando el sentido dado
  
-![image](https://user-images.githubusercontent.com/105671364/176827616-baa692a9-a984-443b-a332-d35a3fa18686.png)
+![image](https://user-images.githubusercontent.com/105671364/176931580-0a96b523-72f1-4fea-a6af-8bcd45f27e8a.png)
 
 4.5.3. Haga “cero” la fuente de voltaje de 12 V (V2) y mida el voltaje VA y la corriente
 IX, respetando tanto la polaridad del voltaje como el sentido de la corriente que se
