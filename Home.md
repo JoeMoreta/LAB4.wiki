@@ -14,11 +14,11 @@
 
 ## 3. EXPLICACIÓN DEL PROCEDIMIENTO 
 
-4.5.1. Arme el circuito que se muestra en la figura 4.1.
+Arme el circuito que se muestra en la figura 4.1
 
 ![image](https://user-images.githubusercontent.com/105671364/176827477-c48c717a-03e7-437d-af88-abb57e30c41a.png)
 
-4.5.2. Con las dos fuentes conectadas, mida el voltaje VA y la corriente IX, respetando
+Con las dos fuentes conectadas, mida el voltaje VA y la corriente IX, respetando
 tanto la polaridad del voltaje como el sentido de la corriente que se proporcionan. Anote
 el valor de las mediciones en la tabla 4.1 y 4.2 respectivamente.
 
@@ -32,7 +32,7 @@ Corriente total respetando el sentido dado
  
 ![image](https://user-images.githubusercontent.com/105671364/176931580-0a96b523-72f1-4fea-a6af-8bcd45f27e8a.png)
 
-4.5.3. Haga “cero” la fuente de voltaje de 12 V (V2) y mida el voltaje VA y la corriente
+Haga “cero” la fuente de voltaje de 12 V (V2) y mida el voltaje VA y la corriente
 IX, respetando tanto la polaridad del voltaje como el sentido de la corriente que se
 proporcionan. Anote el valor de las mediciones en la tabla 4.1 y 4.2 respectivamente.
 
@@ -46,7 +46,7 @@ Corriente Ix
 
 ![image](https://user-images.githubusercontent.com/105671364/176827697-a049a14a-9c95-4222-a2d0-0829b0360ebe.png)
 
-4.5.4. Haga “cero” la fuente de voltaje de 20 V (V1) y mida el voltaje VA y la corriente
+Haga “cero” la fuente de voltaje de 20 V (V1) y mida el voltaje VA y la corriente
 IX, respetando tanto la polaridad del voltaje como el sentido de la corriente que se
 proporcionan. Anote el valor de las mediciones en la tabla 4.1 y 4.2 respectivamente.
 
